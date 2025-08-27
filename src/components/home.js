@@ -7,7 +7,7 @@ function Home(){
      const nav = useNavigate()
 
      const navigate= ()=>{
-        nav('App')
+        nav('/')
      }
 
 

@@ -10,7 +10,7 @@ function LogInForm(){
         const nav = useNavigate()
 
      const navigate= ()=>{
-        nav('/App')
+        nav('/')
      }
 
 

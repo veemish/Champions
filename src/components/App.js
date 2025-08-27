@@ -17,7 +17,7 @@ function App() {
     <Routes>
       <Route path='/'  element={<Navigation/>} />
       <Route path='/App'  element={<Navigation/>} />
-      <Route path='/App/home' element={<Home/>}  /> 
+      <Route path='/home' element={<Home/>}  /> 
     <Route path='/login' element={ <LogInForm/> }  />
     </Routes>
     </BrowserRouter>
