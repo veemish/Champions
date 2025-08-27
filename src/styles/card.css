@@ -1,0 +1,25 @@
+.section1{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 40%;
+    gap: 5rem;
+   height: 100vh;
+   width: 100vw;
+   padding: 15px 25px;
+   position: static;
+
+
+}
+
+.pg_section{
+    
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: lighter;
+    
+}
+
+.img_card1{
+    width: 320px;
+    height: 325px;
+    justify-self: end;
+}
