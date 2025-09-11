@@ -1,7 +1,8 @@
 import '../styles/home.css'
 import { useNavigate } from 'react-router-dom'
-import Button from './button'
-import LogInForm from './login'
+//import Button from './button'
+//import Button from './button'
+//import LogInForm from './login'
 
 
 
@@ -11,7 +12,7 @@ function Home(){
 
      const navigate= ()=>{
         nav('/')
-        
+        //nav('./login')
         
      }
 
@@ -44,14 +45,14 @@ function Home(){
             
            
             <div className="hero-buttons">
-              <h1 to="/platform" className="btn btn-primary btn-large" onClick={navigate}>
+              <a href="/platform" className="btn btn-primary btn-large" onClick={navigate}>
                 <span className="btn-icon">🚀</span>
                 Home 
-              </h1>
-              <h1 to="/login" className="btn btn-secondary btn-large">
+              </a>
+              <a href="/login" className="btn btn-secondary btn-large" onClick={navigate}>
                 <span className="btn-icon">👋</span>
-                <Button onClick={LogInForm} >Login</Button>
-              </h1>
+                Login
+              </a>
             </div>
           </div>
           

@@ -271,7 +271,7 @@ function SignUpForm(){
 
 
                 <div className="form-footer">
-                   <p>Alred have an account? <a href='login.js'> Login </a>  </p>
+                   <p>Alred have an account? <a href='/login' onClick={navigate}> Login </a>  </p>
                 </div>
            </form>
          </div>  
