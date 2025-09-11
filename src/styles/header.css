@@ -1,0 +1,24 @@
+.pg_header {
+    /*display: flex;
+    flex-direction: row;
+   */
+   
+   /*display: flex;
+   flex-direction: row;
+   justify-self: flex-start;*/
+   color: rgb(45, 159, 226);
+  /* border: 2px solid rgb(45, 159, 226); 
+   border-radius: 5px; */
+   font-size: 1.2rem;
+  font-weight: 900;
+  /*color: #1e40af;*/
+  margin-bottom: 2rem;
+  line-height: 1.2;
+   
+}
+
+/*.pg_title { 
+    color: rgb(45, 159, 226);
+
+
+}*/

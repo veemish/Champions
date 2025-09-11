@@ -1,6 +1,26 @@
 .navigation{
-    display: flex;
+    display: grid;
+    font-size: 10px;
+    grid-template-rows: auto;
+    grid-template-columns: 130px 100px 90px 30px;
+    grid-template-rows: auto ;
+    column-gap: 3px;
+    padding: 5px;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: center;
+    align-content: space-around;
     
+
+    
+}
+
+.pg_platform{
+     
+    /*border:  solid rgb(45, 159, 226) ;*/
+    color: rgb(45, 159, 226);
+}
+
+.pg_login{
+ color: rgb(45, 159, 226);
+ 
 }

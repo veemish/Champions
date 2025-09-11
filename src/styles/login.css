@@ -1,0 +1,29 @@
+.homebtn{
+    font-size: 20px;
+    color: rgb(45, 159, 226);
+    /*display: flex;
+    justify-self: end;*/
+
+}
+
+.form-header{
+   /*border: 2px solid rgb(45, 159, 226); 
+   border-radius: 5px;*/
+   margin: 10px;
+   border: rgb(45, 159, 226);
+   display: grid;
+   grid-template-columns: 350px 200px 470px;
+    gap: 150px;
+  align-items: center;
+ 
+} 
+
+.form{
+  border: solid rgb(52, 139, 194) 2px;
+  height: 30rem;
+  width: 45rem;
+  margin: auto;
+  padding: 5em;
+  /*margin: 25px 100px;*/
+  border-radius: 15px;
+}

@@ -1,5 +1,10 @@
 .section1{
     display: grid;
+    color: #f7fafc;
+    background-color: #1a202c;
+
+
+    /*display: grid;
     grid-auto-flow: column;
     grid-auto-columns: 40%;
     gap: 5rem;
@@ -7,7 +12,7 @@
    width: 100vw;
    padding: 15px 25px;
    position: static;
-
+*/
 
 }
 
@@ -19,7 +24,9 @@
 }
 
 .img_card1{
-    width: 320px;
-    height: 325px;
-    justify-self: end;
+    
+     height: 345px;
+     width: 300px;
+     color: #f7fafc;
+     background-color: #1a202c;
 }

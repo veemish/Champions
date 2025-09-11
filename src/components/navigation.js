@@ -22,8 +22,9 @@ function Navigation(){
 
     return(
           <nav className='navigation'>
-          <button   className='pg_platform'  onClick={nav_platform} >{platform}</button>
-          <button   className='pg_login' onClick={nav_login}  >{login}</button>
+          <h1   className='pg_platform'  onClick={nav_platform} >{platform}</h1>
+          <br/>
+          <h1   className='pg_login' onClick={nav_login}  >{login}</h1>
           </nav>
     
     )
